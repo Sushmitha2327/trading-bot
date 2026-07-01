@@ -1,0 +1,23 @@
+2026-07-01 22:48:17,041 - INFO - Trading bot started \U0001f680
+2026-07-01 22:48:17,107 - INFO - Placing order...
+2026-07-01 22:48:17,107 - INFO - Response: {'orderId': 12345, 'status': 'FILLED', 'symbol': 'BTCUSDT', 'side': 'BUY', 'price': 'mock_price'}
+2026-07-01 22:54:51,096 - INFO - Trading bot started \U0001f680
+2026-07-01 22:54:51,097 - INFO - Placing order...
+2026-07-01 22:54:51,097 - INFO - Response: {'orderId': 12345, 'status': 'FILLED', 'symbol': 'BTCUSDT', 'side': 'BUY', 'price': 'mock_price'}
+2026-07-01 22:57:28,000 - INFO - Trading bot started \U0001f680
+2026-07-01 22:58:24,381 - INFO - Trading bot started \U0001f680
+2026-07-01 22:59:55,290 - INFO - Trading bot started \U0001f680
+2026-07-01 23:00:20,366 - INFO - Placing order...
+2026-07-01 23:00:20,366 - INFO - Response: {'orderId': 12345, 'status': 'FILLED', 'symbol': 'BTCUSDT', 'side': 'BUT', 'type': 'MARKET'}
+2026-07-01 23:16:34,631 - INFO - Trading bot started \U0001f680
+2026-07-01 23:17:09,885 - INFO - Placing order...
+2026-07-01 23:17:09,886 - INFO - Response: {'orderId': 12345, 'status': 'FILLED', 'symbol': 'BICUSDT', 'side': 'BUY', 'type': 'MARKET', 'executedQty': 0.01, 'avgPrice': 'MARKET'}
+2026-07-02 00:21:56,008 - INFO - Trading bot started \U0001f680
+2026-07-02 00:22:28,501 - INFO - Placing order...
+2026-07-02 00:22:28,501 - INFO - Response: {'orderId': 12345, 'status': 'FILLED', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'executedQty': 0.01, 'avgPrice': 50.0}
+2026-07-02 00:39:08,657 - INFO - Trading bot started \U0001f680
+2026-07-02 00:39:36,898 - INFO - Placing order...
+2026-07-02 00:39:36,899 - INFO - Response: {'orderId': 12345, 'status': 'FILLED', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'executedQty': 0.01, 'avgPrice': 'MARKET'}
+2026-07-02 00:55:01,520 - INFO - Trading bot started \U0001f680
+2026-07-02 00:56:04,349 - INFO - Placing order...
+2026-07-02 00:56:04,350 - INFO - Response: {'orderId': 12345, 'status': 'FILLED', 'symbol': 'GIT --VERSION', 'side': 'BUY', 'type': 'LIMIT', 'executedQty': 0.01, 'avgPrice': 50.0}
